@@ -1,0 +1,10 @@
+# 忽略所有模型权重文件
+*.pth
+*.pt
+*.h5
+*.onnx
+*.pb
+*.bin
+
+# 忽略模型文件夹
+best_models/
